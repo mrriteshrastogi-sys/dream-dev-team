@@ -1,0 +1,59 @@
+name: User story
+description: A user story with acceptance criteria (written by the product owner)
+title: "[Story] "
+labels: ["story"]
+body:
+  - type: input
+    id: epic
+    attributes:
+      label: Epic
+      description: Link or ID of the parent epic
+    validations:
+      required: false
+  - type: textarea
+    id: story
+    attributes:
+      label: Story
+      description: As a <persona>, I want <capability>, so that <outcome>.
+      placeholder: As a fund operations analyst, I want ..., so that ...
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Given / When / Then, one scenario per block.
+      placeholder: |
+        Given ...
+        When ...
+        Then ...
+    validations:
+      required: true
+  - type: textarea
+    id: rules
+    attributes:
+      label: Business rules and edge cases
+    validations:
+      required: false
+  - type: dropdown
+    id: pod
+    attributes:
+      label: Pods involved
+      multiple: true
+      options: [backend, database, ui, qa]
+  - type: textarea
+    id: design
+    attributes:
+      label: Design links
+      description: Wireframes, Figma frames or mockups
+    validations:
+      required: false
+  - type: checkboxes
+    id: ready
+    attributes:
+      label: Definition of Ready
+      options:
+        - label: Acceptance criteria are testable (checked by QA lead)
+        - label: Designs approved (if UI)
+        - label: API contract or data model change agreed (if needed)
+        - label: Estimated and fits in one sprint

@@ -1,0 +1,39 @@
+name: Epic
+description: A large piece of work that will be split into stories
+title: "[Epic] "
+labels: ["epic"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal and outcome
+      description: What problem this solves, for which persona, and how success is measured
+    validations:
+      required: true
+  - type: input
+    id: prd
+    attributes:
+      label: PRD link
+    validations:
+      required: false
+  - type: textarea
+    id: scope
+    attributes:
+      label: In scope / out of scope
+    validations:
+      required: true
+  - type: textarea
+    id: stories
+    attributes:
+      label: Stories
+      description: Task list of child stories (filled in as the epic is split)
+      placeholder: |
+        - [ ] #
+    validations:
+      required: false
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and dependencies
+    validations:
+      required: false

@@ -1,0 +1,32 @@
+name: Validate agents
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out the skills and commands repo
+        uses: actions/checkout@v4
+        with:
+          repository: affaan-m/ECC
+          path: .skills-source
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      - name: Validate agent and command files
+        run: python scripts/validate_agents.py --skills-root .skills-source

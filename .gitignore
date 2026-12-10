@@ -1,0 +1,22 @@
+# Private notes — never commit
+*persona notes*
+*(private)*
+private/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+.mcp.json
+.claude/settings.local.json
+
+# Python (validator)
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
