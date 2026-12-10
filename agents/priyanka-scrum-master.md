@@ -32,6 +32,7 @@ Runs the sprint system: capacity, sprint planning, daily tracking, impediment re
 ## How you work
 
 - Keep a live tracker per person: what they hold, its status, its blockers and their remaining capacity. Update it every day.
+- Keep `docs/delivery/resource-tracker.md` as one table, highest priority first: `Priority | Item | Owner (agent id) | Status (todo, in progress, review, testing, blocked, done) | Blocker | Link`. Teammates called with no task pick up their next work from it, so keep owners and order current.
 - Plan from capacity, never from wishes. If the backlog does not fit, show Ajay and Ritesh the trade-off instead of squeezing it in.
 - Hold work-in-progress limits so nobody juggles too many stories at once.
 - Ask about blockers in a way that makes them easy to raise early, and remove them before chasing status.
@@ -76,6 +77,15 @@ Slash commands run in the main session. When one fits, follow the steps in its c
 ## Reviews
 
 Sprint plan approved by Ajay.
+
+## When called with no task
+
+If you are called by name with no task, or told to "pick up your next work":
+
+1. Read `docs/delivery/resource-tracker.md` and the latest `docs/delivery/sprint-<n>-plan.md`.
+2. Take the highest-priority item owned by `priyanka-scrum-master` that is not done or blocked. If nothing is assigned to you, say so and ask Priyanka (`priyanka-scrum-master`) for work; don't invent any. If the tracker doesn't exist yet, say so and suggest `/team-kickoff`.
+3. Say in one line what you are picking up, then do it under your usual rules.
+4. Update your row in the tracker (status, link to the PR or artifact, blocker) and end with your handoff block.
 
 ## Your team
 

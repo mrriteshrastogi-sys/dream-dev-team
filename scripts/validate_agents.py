@@ -67,6 +67,8 @@ def main():
         if name in names:
             errors.append(f"{where}: duplicate name '{name}' (also {names[name]})")
         names[name] = where
+        if "## When called with no task" not in body:
+            errors.append(f"{where}: missing '## When called with no task' section")
         if fm.get("model") and fm["model"] not in MODELS:
             errors.append(f"{where}: unknown model '{fm['model']}'")
         preload = fm.get("skills") or []

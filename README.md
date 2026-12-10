@@ -32,7 +32,7 @@ Then open the project in Claude Code, run `/agents` to check the team is listed,
 
 ```
 agents/                 21 agent definitions
-commands/               /team-kickoff and /team-sprint
+commands/               /team-kickoff, /team-sprint and /standup
 TEAM.md                 org chart, roster, workflow, review chains
 templates/project/      CLAUDE.md, .claude/settings.json and .mcp.json.example for your projects
 scripts/install.sh      install into a project or ~/.claude
