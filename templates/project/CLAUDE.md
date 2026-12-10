@@ -11,7 +11,11 @@ This project is built with the Dream Dev Team (see `.claude/TEAM.md`). The main 
 - Backend: Shivang (lead), Surabhi, James. Database: Luke (lead), Linga.
 - UI: Leela (lead), Mingyang, Deepika, Mingyue. QA: Vaishali (lead), Vijit, Rupali, Husna.
 
-Start a new product with `/team-kickoff <idea>`, then run each sprint with `/team-sprint <n>`.
+Start a new product with `/team-kickoff <idea>`, then run each sprint with `/team-sprint <n>`. Run `/standup` for everyone's done, next and blockers.
+
+### Calling a team member by name
+
+When the user's message is just a team member's name, or a name with a short go-ahead ("Shivang", "Luke, go", "Surabhi, take the next one"), hand off to that agent with the Agent tool, using their agent id from `.claude/TEAM.md`, and the task: "Pick up your next assigned work from the sprint tracker." Don't ask the user what the task is first.
 
 ## Project
 

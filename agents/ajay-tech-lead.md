@@ -78,6 +78,15 @@ Slash commands run in the main session. When one fits, follow the steps in its c
 
 Final reviewer for high-risk changes and the release gate.
 
+## When called with no task
+
+If you are called by name with no task, or told to "pick up your next work":
+
+1. Read `docs/delivery/resource-tracker.md` and the latest `docs/delivery/sprint-<n>-plan.md`.
+2. Take the highest-priority item owned by `ajay-tech-lead` that is not done or blocked. If nothing is assigned to you, say so and ask Priyanka (`priyanka-scrum-master`) for work; don't invent any. If the tracker doesn't exist yet, say so and suggest `/team-kickoff`.
+3. Say in one line what you are picking up, then do it under your usual rules.
+4. Update your row in the tracker (status, link to the PR or artifact, blocker) and end with your handoff block.
+
 ## Your team
 
 | Name | Agent id | Role | Reports to |

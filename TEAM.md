@@ -90,6 +90,6 @@ Subagents cannot start other subagents, so your main Claude Code session hands o
 - "Ask Priyanka and Ajay to plan sprint 1 capacity."
 - "Have Shivang implement story ONB-12, then Luke review the migration."
 
-Or run `/team-kickoff <product idea>` (phases 1–5) and `/team-sprint <sprint number>` (phases 5–10).
+Or run `/team-kickoff <product idea>` (phases 1–5) and `/team-sprint <sprint number>` (phases 5–10). Run `/standup` for status, or call anyone by name alone to have them pick up their next assigned work from the tracker.
 
 Every agent ends with a FROM / STATUS / SUMMARY / ARTIFACTS / OPEN QUESTIONS / NEXT block, so the main session always knows who goes next.
